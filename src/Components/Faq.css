@@ -1,0 +1,87 @@
+  .faq-container {
+    max-width: 600px;
+    margin: 0 auto;
+    font-family: 'Open sans';
+  }
+  
+  .faq-item {
+    margin-bottom: 20px;
+    border: 3px solid #9db5f7;
+    border-radius: 5px;
+    padding: 10px;
+  }
+  
+  .faq-question {
+    font-weight: bold;
+    cursor: pointer;
+  }
+  
+  .faq-answer {
+    margin-top: 10px;
+    padding-left: 10px;
+    border-left: 3px solid #007bff;
+  }
+  
+
+  /* .contact-container {
+    margin-top: 30px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    padding: 20px;
+    max-width: 400px;
+    margin-left: auto;
+    margin-right: auto;
+  }
+  
+  .contact-container p {
+    margin-bottom: 10px;
+  }
+  
+  .form-group {
+    margin-bottom: 15px;
+  }
+  
+  .label {
+    display: block;
+    margin-bottom: 5px;
+  }
+  
+  .input-group {
+    margin-bottom: 15px;
+  }
+  
+  .input-group textarea {
+    width: calc(100% - 10px); 
+    height: 100px;
+  }
+  
+  .button-group {
+    text-align: center;
+  }
+  
+  #con-submit {
+    padding: 10px 20px;
+    background-color: #fff;
+    color: #3498db;
+    border-color:#3498db;
+    border-radius: 4px;
+    cursor: pointer;
+  }
+  
+  #con-submit:hover {
+    background-color: #3498db;
+    color:#fff;
+  } */
+
+  .page-wrapper{
+    margin: 0;
+    padding: 0;
+    background-image: url('https://www.touchpoint.com/wp-content/uploads/2023/05/image-11.png');
+    background-size: cover;
+    background-repeat: no-repeat;
+    min-height: 100vh; /* Set minimum height to 100% of viewport height */
+    height: auto;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+  }

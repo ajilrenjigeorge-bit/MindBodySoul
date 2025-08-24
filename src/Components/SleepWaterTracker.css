@@ -1,0 +1,77 @@
+.page {
+  margin: 0;
+  padding: 0;
+  background-image: url('images/sky.jpg');
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  font-family: 'Arial', sans-serif;
+  color: white; /* Set default font color to white */
+}
+
+
+.app {
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  height: 100vh;
+}
+
+.tracker-wrapper {
+  width: 300px;
+  margin: 10px;
+  background-color: rgba(255, 255, 255, 0.8);
+  padding: 20px;
+  border-radius: 10px;
+}
+
+.tracker {
+  border: 2px solid #ddd;
+  padding: 40px;
+  text-align: center;
+  color: white; /* Set font color to white */
+}
+
+h2 {
+  margin-bottom: 10px;
+}
+
+button {
+  margin: 10px;
+  padding: 10px 20px;
+  cursor: pointer;
+  color: rgb(7, 7, 7); /* Set font color to white */
+}
+
+/* p {
+  color: green;
+} */
+
+.glass-images,
+.sleep-images {
+  margin-top: 20px;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+
+.glass-image,
+.sleep-image {
+  width: 30px;
+  height: 30px;
+  margin: 5px;
+}
+
+/* Adjust font color for the message within the tracker */
+.tracker p {
+  color: red;
+}
+
+.tracker h2 {
+  font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  color: black;
+}
+
+.tracker span {
+  color: black;
+}

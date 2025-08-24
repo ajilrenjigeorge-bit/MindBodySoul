@@ -1,0 +1,73 @@
+.mental-health-container {
+  text-align: center;
+  background-image: url('/images/mh.jpg');
+  background-size: cover;
+  background-position: center;
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  background-attachment: fixed;
+}
+
+.page-heading {
+  color: #fff;
+  margin-top: 50px;
+}
+
+.card-container {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-evenly;
+  margin-top: 1px;
+}
+
+.card {
+  width: 200px;
+  height: 80px;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  padding: 20px;
+  margin: 10px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+  cursor: pointer;
+  transition: transform 0.2s ease-in-out;
+  color: #000;
+}
+
+.card:hover {
+  transform: scale(1.05);
+}
+
+/* Set individual background images for each card */
+.card:nth-child(1) {
+  background-image: url('/images/me.jpg');
+}
+
+.card:nth-child(2) {
+  background-image: url('/images/sleep.jpeg');
+}
+
+.card:nth-child(3) {
+  background-image: url('/images/podcasts.jpeg');
+}
+
+.card:nth-child(4) {
+  background-image: url('/images/contact.jpeg');
+}
+
+.card {
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  overflow: hidden;
+}
+
+.card h2 {
+  color: #ffffff;
+}
+
+a {
+  text-decoration: none; /* Remove underline */
+}

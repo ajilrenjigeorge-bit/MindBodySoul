@@ -1,0 +1,77 @@
+/* ExercisePage.css */
+.exercise-page {
+    text-align: center;
+    padding: 20px;
+    font-family: 'Helvitica';
+    background-image: url("https://images.unsplash.com/photo-1615715494617-ef96a477ee79?w=600&auto=format&fit=crop&q=60&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxjb2xsZWN0aW9uLXBhZ2V8OHwxNDg2OTI1NHx8ZW58MHx8fHx8.jpg"); /* Replace with the actual image URL */
+    background-size: cover; /* Ensure the image covers the entire container */
+    background-position: center; /* Center the image */
+    background-repeat: no-repeat; 
+    height: 100%; /* Make the container height 100% of the viewport height */
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    color: #000;
+  }
+  
+  .exercise-page h1 {
+    margin-bottom: 15px;
+    margin-top: 10px;
+  }
+
+  .ex_card-container {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 20px;
+  }
+  
+  .ex_card {
+    width:300px;
+    border: 1px solid #000;
+    border-radius: 8px;
+    overflow: hidden;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    transition: transform 0.3s ease-in-out;
+  }
+  
+  .ex_card:hover {
+    transform: scale(1.05);
+  }
+  
+  .card-image {
+    width: 100%;
+    height: auto;
+    border-bottom: 1px solid #ddd;
+  }
+  
+  .ex_card-content {
+    padding: 16px;
+  }
+  
+  h2 {
+    margin-bottom: 3px;
+  }
+  
+  .exbut {
+    padding: 8px 16px;
+    background-color: #3498db;
+    color: #fff;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    transition: background-color 0.3s ease-in-out;
+  }
+  
+  .exbut:hover {
+    background-color: #2980b9;
+  }
+  
+  .selected-category-content {
+    margin-top: 20px;
+    padding: 20px;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+  }
+  

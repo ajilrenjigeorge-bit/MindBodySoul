@@ -1,0 +1,173 @@
+.contain {
+    font-family: Arial, sans-serif;
+    line-height: 1.6;
+    width: 100vw; /* Set width to 100vw to cover the entire viewport width */
+    height: 100vh; /* Set height to 100vh to cover the entire viewport height */
+    margin: 0;
+    padding: 0;
+    background-color: #f8f8f8;
+    background-image: url('/images/SexEd.jpg'); 
+    background-size:cover;
+    background-position: center;
+    overflow-x: hidden;
+  }
+  
+  .contain header {
+    text-align: center; /* Center align text */
+  }
+
+  .contain section + section {
+    margin-top: -20px; /* Adjust the negative margin as needed */
+    overflow-y: auto;
+  }
+
+  /* .contain .section {
+    margin-bottom: 20px;
+    height: 400px; 
+    overflow-y: auto;
+  } */
+  
+  
+  .contain h2 {
+    margin-bottom: 15px;
+  }
+  
+  .contain .article,
+  .contain .video,
+  .contain .post {
+    background-color: #fff;
+    padding: 20px;
+    border-radius: 5px;
+    margin-bottom: 70px;
+  }
+  
+  .contain .article h3,
+  .contain .video h3,
+  .contain .post h3 {
+    font-family:cursive;
+    margin-bottom: 10px;
+  }
+
+  .contain .article p,
+  .contain .video p,
+  .contain .post p {
+    font-family:cursive;
+    margin-bottom: 10px;
+  }
+  
+  .contain .article a,
+  .contain .post a {
+    display: block;
+    margin-top: 10px;
+    text-decoration: none;
+    color: #007bff;
+  }
+  
+  .contain footer {
+    text-align: center;
+    margin-top: 50px;
+    padding: 10px 0;
+    background-color: #333;
+    color: #fff;
+  }
+  
+  .contain .quote {
+    font-family: 'Times New Roman', serif;
+    font-style: italic;
+    font-size: 18px;
+    margin-bottom: 20px;
+  }
+  
+  .contain .quote p {
+    margin-top: 0;
+  }
+  
+  .contain section h2 {
+    margin-top: 10px; /* Add margin to separate h2 elements */
+    margin-bottom: 10px; /* Reduce margin between h2 and h3 */
+  }
+  
+  .contain section h3 {
+    margin-top: 5px; /* Reduce margin between h2 and h3 */
+    margin-bottom: 10px; /* Add margin to separate h3 elements */
+  }
+
+  .contain header nav {
+    display: flex; /* Use flexbox for alignment */
+    justify-content: center;
+}
+  
+  .contain header nav ul {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    text-align: center;
+  }
+  
+  .contain header nav ul li {
+    display: inline-block; /* Display links horizontally */
+  }
+  
+  .contain header nav ul li a {
+    display: block;
+    padding: 10px 20px;
+    text-decoration: none;
+    color: #fff;
+    transition: background-color 0.3s ease;
+  }
+  
+  .contain header nav ul li a:hover {
+    background-color: #555;
+  }
+
+.contain .article-list,
+.contain .post-list {
+  height: 100%; /* Fill the entire height of the section */
+  width: 70%;
+  overflow-y: auto;
+  text-align: center;
+}
+
+.contain .video-list{
+    width: 50%;
+    height: 100%;
+    overflow-y: auto;
+    text-align: center;
+}
+
+.fixed-nav {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    background-color: #fff; /* Adjust as needed */
+    z-index: 1000; /* Ensure it's above other elements */
+    font-family: 'Times New Roman', Times, serif;
+  }
+  
+  .fixed-nav ul {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    text-align: center;
+  }
+  
+  .fixed-nav ul li {
+    display: inline-block;
+    margin-right: 20px; /* Adjust spacing between links */
+  }
+  
+  .fixed-nav ul li:last-child {
+    margin-right: 0;
+  }
+  
+  .fixed-nav ul li a {
+    text-decoration: none;
+    color: #333; /* Adjust link color */
+    font-weight: bold;
+    transition: color 0.3s ease;
+  }
+  
+  .fixed-nav ul li a:hover {
+    color: #007bff; /* Adjust link color on hover */
+  }

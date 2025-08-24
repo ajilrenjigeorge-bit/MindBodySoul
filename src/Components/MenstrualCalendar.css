@@ -1,0 +1,46 @@
+.red {
+  background-color: red; 
+}
+
+.Ovulation {
+  background-color: lightblue; 
+}
+
+.pink {
+  background-color: pink; 
+}
+
+#periods {
+  font-family: 'Garamond';
+  background-image: url("https://ohparent.com/wp-content/uploads/2021/03/AdobeStock_320837712-scaled.jpeg"); 
+  background-repeat: no-repeat;
+  background-size:cover;
+  background-position: center;
+  width:100%;
+  margin:0px;
+  height: 100vh;
+  padding:20px;
+}
+
+
+#mainContainer {
+  display: flex;
+  justify-content: space-around;
+}
+
+#inputSection, #calendarSection, #notesSection {
+  width: 30%;
+  margin: 20px;
+  height: 50%;
+}
+
+textarea {
+  resize: none;
+  width: 100%;
+}
+
+.pbutton {
+  margin-top: 10px;
+}
+
+

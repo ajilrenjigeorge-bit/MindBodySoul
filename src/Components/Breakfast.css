@@ -1,0 +1,92 @@
+
+.breakfast-container {
+    text-align: center;
+    padding: 20px; 
+    background-image:url("https://stiritupmagazine.co.uk/wp-content/uploads/2015/03/Hospital-food-background.jpg");
+    background-repeat: no-repeat;
+    background-size: cover; /* This will make the background image cover the entire container */
+    background-position: center;
+    width: 100%;
+    margin:0px;
+    height:100vh;
+  }
+  
+  .breakfast-container h1 {
+    font-size: 28px;
+    color: #333;
+  }
+  
+  .search-bar-bf {
+    margin-top: 20px;
+  }
+
+  select{
+    padding: 12px; /* Increase padding for a larger dropdown */
+    margin-right: 10px;
+    width: 200px; /* Set a width for the dropdown */
+    overflow-y: auto;
+    font-size: medium;
+  }
+  
+  input {
+    padding: 8px;
+    margin-right: 10px;
+  }
+  
+  .breakfast-container button {
+    padding: 8px 16px;
+    background-color: #4caf50;
+    color: #fff;
+    border: none;
+    cursor: pointer;
+  }
+  
+  .selected-items-bf {
+    margin-top: 20px;
+  }
+  
+  .selected-items-bf ul {
+    list-style-type: none;
+    padding: 0;
+  }
+  
+  li {
+    margin-bottom: 10px;
+    font-size: 16px;
+  }
+  
+  .popup-bf {
+    position: fixed;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    background-color: #fff;
+    padding: 20px;
+    border: 1px solid #ccc;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+  }
+  
+  .popup-bf img {
+    max-width: 100%;
+    height: auto;
+    margin-top: 10px;
+  }
+  
+  .action-buttons {
+    margin-top: 20px;
+  }
+  
+  .action-buttons button {
+    margin-right: 10px;
+    padding: 10px 20px;
+    font-size: 16px;
+    background-color: #4caf50;
+    color: #fff;
+    border: none;
+    cursor: pointer;
+  }
+  
+  .action-buttons button:hover {
+    background-color: #45a049;
+  }
+  

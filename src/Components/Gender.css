@@ -1,0 +1,44 @@
+.gender-container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    font-family: 'helvitica';
+  }
+  
+  .row {
+    display: flex;
+    margin-bottom: 20px;
+  }
+  
+  .image-container {
+    margin-right: 10px;
+    text-align: center;
+    padding-left: 35px;
+    padding-right: 35px;
+  }
+  
+  .image-container img {
+    width: 125px;
+    height: 125px;
+    object-fit: cover;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+
+  }
+
+
+  
+  .gender-button {
+    margin-top: 5px;
+    background-color: #007bff;
+    color: #fff;
+    border: none;
+    padding: 5px 10px;
+    border-radius: 5px;
+    cursor: pointer;
+  }
+  
+  .gender-button:hover {
+    background-color: #0056b3;
+  }
+  

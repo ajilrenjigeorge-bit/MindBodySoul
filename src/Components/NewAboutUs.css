@@ -1,0 +1,81 @@
+.new-about-us-container {
+    padding: 40px;
+    background-color: #f8f9fa;
+    border-radius: 10px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+    background-image: url('/images/aboutbg.jpg'); /* Replace 'path/to/your/image.jpg' with the actual path to your image */
+    background-size: cover; /* Cover the entire viewport */
+    background-position: center; /* Center the background image */
+    background-repeat: no-repeat; /* Prevent the background from repeating */
+  }
+  
+  .new-about-us-content {
+    max-width: 800px;
+    margin: 0 auto;
+    text-align: center;
+  }
+  
+  .new-about-us-content h1 {
+    font-size: 32px;
+    margin-bottom: 30px;
+    color: #fafafa;
+  }
+  
+  .new-about-us-content p {
+    font-size: 18px;
+    line-height: 1.6;
+    margin-bottom: 20px;
+    color: #ffffff;
+  }
+  
+  .new-about-us-developers {
+    text-align: center; /* Center the text */
+    justify-content: center; /* Horizontally center the items */
+  }
+  
+  .developer {
+    display: flex; /* Display items side by side */
+    flex-direction: column; /* Align items vertically */
+    align-items: center; /* Center items horizontally */
+    text-align: center;
+    margin: 0 20px; /* Add margin for spacing between developer sections */
+  }
+  
+  .developer-image {
+    width: 100px;
+    height: 100px;
+    background-size: cover;
+    background-position: center;
+    border-radius: 50%;
+  }
+  
+  .aiswarya {
+    background-image: url('/images/aiswarya.jpg');
+  }
+  
+  .ajil {
+    background-image: url('/images/ajil.jpg');
+  }
+  
+  .new-about-us-developers h2 {
+    font-size: 24px;
+    margin-bottom: 20px;
+    color: #fffbfb;
+  }
+  
+  .new-about-us-developers .developer {
+    margin-top: 20px;
+  }
+  
+  .new-about-us-developers .developer img {
+    width: 150px;
+    height: 150px;
+    border-radius: 50%;
+    margin-bottom: 10px;
+  }
+  
+  .new-about-us-developers .developer p {
+    font-size: 18px;
+    color: #ffffff;
+  }
+

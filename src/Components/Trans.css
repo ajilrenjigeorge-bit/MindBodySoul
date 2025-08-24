@@ -1,0 +1,46 @@
+.trans-container {
+    font-family: 'helvitica';
+    margin: 0;
+    padding: 0;
+    background-image: url('https://preview.redd.it/2uzra6yexkz41.png?width=1200&format=png&auto=webp&s=4683de477ee3fcdf6a8277053b5f5688b45289c6');
+    background-size: cover;
+  background-repeat: no-repeat;
+  height: 100%;
+  }
+  
+  /* Header styles */
+  .trans-container h2 {
+    text-align: center;
+    padding: 20px;
+  }
+  
+  /* Content container styles */
+  .trans-container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+  }
+  
+  /* Word navigation styles */
+  .word-navigation {
+    display: flex;
+    gap: 20px;
+    margin-bottom: 20px;
+  }
+  
+  /* Style for each word button */
+  .word-button {
+    background-color:#007bff; /* Green background */
+    border: none;
+    color: white;
+    padding: 10px 20px;
+    text-align: center;
+    text-decoration: none;
+    display: inline-block;
+    font-size: 16px;
+    cursor: pointer;
+    border-radius: 5px;
+  }
+  
+  
+  

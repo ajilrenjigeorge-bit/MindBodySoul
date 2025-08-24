@@ -1,0 +1,80 @@
+
+/* .diet {
+    font-family: 'helvitica';
+  background-color: #fff; 
+   background-image:url("https://i.pinimg.com/736x/d9/03/98/d903986e5f6c281f08dcd22fe730491a.jpg"); 
+  height: 100vh; 
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  } */
+  
+  .didi{
+    background-image: url("https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS4Kc3SmyF98YIwFPtgSSAO4CYBIzNohCNN9V6FNDlE8JAShmEU2t339CQtah95d5-CheU&usqp=CAU.jpg");
+    height: 100vh; 
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    font-family: 'helvitica';
+  }
+  .didi h1 {
+    color: #2f1b12;
+    text-align: center;
+    margin-bottom: 5px;
+  }
+  .didi p{
+    color: #2f1b12;
+    text-align: center;
+  }
+  
+  .didi_cont{
+    display: flex;
+    justify-content: space-around;
+    margin-top: 20px;
+  }
+  
+  .didi-sec {
+    text-align: center;
+    padding: 20px;
+    border-radius: 10px;
+    background-color: #ecd196;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+    transition: transform 0.3s ease-in-out;
+    margin-top: 10px;
+    margin-bottom: 20px;
+    margin-right:5px;
+    margin-left:5px;
+  }
+  
+  .didi-sec:hover {
+    transform: scale(1.05);
+  }
+  
+  .didi-sec h2 {
+    color: #333;
+  }
+  
+  .didi-img{
+    width: 250px;
+    height: 200px;
+    border-radius: 10px;
+    margin-bottom: 10px;
+  }
+  
+  .didi-button {
+    background-color: #4caf50;
+    color: #fff;
+    border: none;
+    padding: 15px 30px;
+    text-align: center;
+    text-decoration: none;
+    display: inline-block;
+    font-size: 18px;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: background-color 0.3s ease-in-out;
+  }
+
+  .didi-button:hover {
+    background-color: #037407;
+  }

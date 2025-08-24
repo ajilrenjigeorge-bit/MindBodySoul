@@ -1,0 +1,66 @@
+.sounds-container {
+    background-image: url('https://images.unsplash.com/photo-1536623975707-c4b3b2af565d?q=80&w=2070&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D');
+    background-size: cover;
+    background-position: center;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+  }
+  
+  .s_tiles {
+    width: 300px;
+    margin: 20px;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+    background-color: #fff;
+    text-align: center;
+  }
+
+  .relaxation {
+    background-color: #e6f7ff; /* Light blue */
+  }
+  
+  .stress-relief {
+    background-color: #ffe6e6; /* Light red */
+  }
+  
+  .mindfulness {
+    background-color: #e6ffe6; /* Light green */
+  }
+  
+  .sleep {
+    background-color: #f2f2f2; /* Light gray */
+  }
+  
+  .energy-boost {
+    background-color: #fff3e6; /* Light orange */
+  }
+  
+  .focus {
+    background-color: #f0f5f5; /* Light teal */
+  }
+  
+.s_tiles p {
+  font-size: 18px;
+  font-weight: bold;
+  margin-bottom: 10px;
+}
+  
+
+  .s_tiles select {
+    width: 100%;
+    margin-bottom: 10px;
+    padding: 8px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    background-color: #f9f9f9;
+    font-size: 16px;
+  }
+  
+  .s_tiles audio {
+    width: 100%;
+    margin-top: 10px;
+  }

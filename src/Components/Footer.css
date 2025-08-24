@@ -1,0 +1,54 @@
+
+footer {
+    background: #190019;
+    font-family: Helvetica;
+    padding: 20px;
+    margin-top: auto;
+  }
+
+  .footer-subscribe {
+    text-align: center;
+    color:#dfb6b2;
+    margin-top: 10px;
+  }
+  
+  .footer-subscribe h3 {
+    font-weight: bold;
+    margin-bottom: 5px;
+  }
+  
+  .footer-subscribe form {
+    margin-top: -20px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+  }
+  
+  .footer-subscribe input {
+    margin-bottom: 10px; 
+  }
+
+  hr {
+    border-color:#dfb6b2;  
+    margin-top: -140px;
+  }
+
+  .footer-social{
+    margin-top: -40px;
+  }
+
+  .desc{
+    margin-top:-20px;
+  }
+  .text-center{
+    text-align:center;
+  }
+
+
+  
+
+  
+  
+
+   
